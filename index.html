@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Grant B. Rebusora | Portfolio</title>
+
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #6366f1;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #6366f1;
+        }
+
+        .download-btn {
+            background: #6366f1;
+            color: #fff;
+            padding: 0.6rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #4f46e5;
+            transform: translateY(-2px);
+        }
+
+        .hero-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-image-wrap {
+    width: 340px;
+    height: 340px;
+    padding: 8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6, #06b6d4);
+    box-shadow: 0 20px 50px rgba(99, 102, 241, 0.25);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    border: 6px solid #0f0f14;
+}
+
+.hero-socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.hero-socials a {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.3s ease;
+}
+
+.hero-socials a:hover {
+    transform: translateY(-4px);
+    background: #6366f1;
+    border-color: #6366f1;
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.35);
+}
+
+.contact-item p a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item p a:hover {
+    color: #ffffff;
+}
+
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #6366f1;
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background: #4f46e5;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            border: 2px solid #6366f1;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(99, 102, 241, 0.1);
+        }
+
+        section {
+            padding: 100px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: #6366f1;
+            font-weight: 500;
+        }
+
+        .about {
+            background: #0f0f0f;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: #bbb;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .about-highlight {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+            border-left: 4px solid #6366f1;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 10px 10px 0;
+            text-align: left;
+        }
+
+        .about-highlight p {
+            color: #ddd;
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
+        .certifications {
+            background: #0a0a0a;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .cert-card {
+            position: relative;
+            background: #111111;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 18px;
+            padding: 1.2rem;
+            transition: 0.3s ease;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-8px);
+            border-color: #6366f1;
+            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.18);
+        }
+
+        .cert-thumb {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .cert-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #6366f1;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .cert-card h3 {
+            font-size: 1.2rem;
+            color: #ffffff;
+            margin-bottom: 0.6rem;
+            line-height: 1.4;
+        }
+
+        .cert-card .issuer {
+            color: #a5b4fc;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+        }
+
+        .cert-card .cert-desc {
+            color: #bdbdbd;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .cert-card .date {
+            color: #8b8b8b;
+            font-size: 0.9rem;
+        }
+
+        .cert-card::after {
+            content: "Click to view certificate";
+            display: block;
+            margin-top: 1rem;
+            color: #6366f1;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .cert-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.88);
+            padding: 2rem;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .cert-modal.show {
+            display: flex;
+        }
+
+        .cert-modal-content {
+            max-width: 90%;
+            max-height: 80vh;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            object-fit: contain;
+            background: #fff;
+        }
+
+        .cert-modal-caption {
+            margin-top: 1rem;
+            color: #ffffff;
+            font-size: 1rem;
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .cert-modal-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 2.5rem;
+            color: #ffffff;
+            cursor: pointer;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .cert-modal-close:hover {
+            color: #6366f1;
+        }
+
+        .projects {
+            background: #0f0f0f;
+        }
+
+        .single-project-wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .featured-project {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            background: linear-gradient(135deg, #111111 0%, #18181b 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: 0.3s ease;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+        }
+
+        .featured-project:hover {
+            transform: translateY(-6px);
+            border-color: #6366f1;
+            box-shadow: 0 20px 60px rgba(99, 102, 241, 0.18);
+        }
+
+        .featured-project-image {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            background: #0b0b0f;
+        }
+
+        .featured-project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .featured-project-content {
+            padding: 2.5rem;
+        }
+
+        .project-label {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #6366f1;
+            margin-bottom: 1rem;
+        }
+
+        .featured-project-content h3 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-subtitle {
+            font-size: 1rem;
+            color: #a5b4fc;
+            margin-bottom: 1.2rem;
+        }
+
+        .project-description {
+            color: #c9c9c9;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .project-tags span {
+            background: rgba(99, 102, 241, 0.14);
+            color: #c7d2fe;
+            border: 1px solid rgba(99, 102, 241, 0.25);
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+        }
+
+        .project-details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .project-detail-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 14px;
+            padding: 1rem;
+        }
+
+        .project-detail-item h4 {
+            color: #ffffff;
+            font-size: 0.95rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .project-detail-item p {
+            color: #a1a1aa;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .contact {
+            background: #0a0a0a;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-item i {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item h4 {
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-item p {
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            background: #1a1a2e;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 1rem;
+            color: #fff;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #6366f1;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            align-self: flex-start;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+
+        footer {
+            background: #050505;
+            padding: 2rem 10%;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 900px) {
+            .featured-project {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-project-image {
+                min-height: 260px;
+            }
+
+            .project-details {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-project-content {
+                padding: 1.5rem;
+            }
+
+            .featured-project-content h3 {
+                font-size: 1.7rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 5%;
+            }
+
+            .cert-modal {
+                padding: 1rem;
+            }
+
+            .cert-modal-content {
+                max-width: 95%;
+                max-height: 75vh;
+            }
+
+            .cert-modal-close {
+                top: 12px;
+                right: 20px;
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#" class="logo">Alexander <span>Grant</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#" class="download-btn">Download CV</a>
+    </nav>
+
+    <section class="hero" id="home">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Alexander Grant B. Rebusora</span></h1>
+            <p>I craft clean, modern, and impactful web applications that blend functionality with exceptional user experience. Passionate about turning complex challenges into elegant, intuitive digital solutions that inspire and engage users.</p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">
+                    <i class="fas fa-eye"></i> View Project
+                </a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="mailto:xanderbardisco@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="[figma.com](https://www.figma.com/design/bKurZrxf9mDifOJlfk6LJA/WearMoKo?node-id=0-1&p=f)" target="_blank" aria-label="Figma">
+                    <i class="fab fa-figma"></i>
+                </a>
+                <a href="tel:+639939597986" aria-label="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-image-wrap">
+                <img src="images/profile/profile-picture.jpg" alt="Alexander Grant B. Rebusora" class="profile-image">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section class="about" id="about">
+        <div class="section-title">
+            <p>Get to know me</p>
+            <h2>About Me</h2>
+        </div>
+        <div class="about-content">
+            <p>I am an aspiring Information Technology student with a strong passion for web development and software engineering. What started as a curiosity about how technology shapes the digital world has grown into a clear ambition to build impactful and innovative solutions.</p>
+            <p>Driven by continuous learning and growth, I am actively sharpening my skills in modern frontend and backend technologies to become a highly adaptable Full-Stack Developer. I enjoy tackling complex problems, creating efficient systems, and developing applications that combine powerful functionality with seamless user experiences.</p>
+            <div class="about-highlight">
+                <p>My long-term goal is to use technology as a force for meaningful change - building web solutions that address real-world challenges while also exploring the dynamic and ever-evolving field of cybersecurity.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="certifications" id="certifications">
+        <div class="section-title">
+            <p>Credentials and Recognition</p>
+            <h2>Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+            <article class="cert-card" data-image="images/certs/paper-presenter.jpg">
+                <img src="images/certs/paper-presenter.jpg" alt="Paper Presenter Recognition" class="cert-thumb">
+                <span class="cert-badge">01</span>
+                <h3>Paper Presenter Recognition</h3>
+                <p class="issuer">Holy Cross of Davao College</p>
+                <p class="cert-desc">
+                    Certificate of Recognition for outstanding contribution as Paper Presenter for the research paper "WearMeKo: A Real-Time Monitoring Application and Emergency Assistance Tool."
+                </p>
+                <p class="date">May 13, 2026</p>
+            </article>
+
+            <article class="cert-card" data-image="images/certs/devops-tools.jpg">
+                <img src="images/certs/devops-tools.jpg" alt="Introduction to DevOps Tools Certificate" class="cert-thumb">
+                <span class="cert-badge">02</span>
+                <h3>Introduction to DevOps Tools</h3>
+                <p class="issuer">Simplilearn SkillUp</p>
+                <p class="cert-desc">
+                    Certificate of Completion for successfully completing the online course Introduction to DevOps Tools.
+                </p>
+                <p class="date">May 31, 2026</p>
+            </article>
+
+            <article class="cert-card" data-image="images/certs/ojt-completion.jpg">
+                <img src="images/certs/ojt-completion.jpg" alt="On-the-Job Training Completion Certificate" class="cert-thumb">
+                <span class="cert-badge">03</span>
+                <h3>On-the-Job Training Completion</h3>
+                <p class="issuer">5th Civil Relations Group, Civil Relations Service, Armed Forces of the Philippines</p>
+                <p class="cert-desc">
+                    Certificate of Completion for successfully finishing 486 hours of On-the-Job Training in support of civil-military operations and ICT-related tasks.
+                </p>
+                <p class="date">May 23, 2025</p>
+            </article>
+
+            <article class="cert-card" data-image="images/certs/capstone-writing-2.jpg">
+                <img src="images/certs/capstone-writing-2.jpg" alt="Capstone Project Writing 2 Workshop Certificate" class="cert-thumb">
+                <span class="cert-badge">04</span>
+                <h3>Capstone Project Writing 2 Workshop</h3>
+                <p class="issuer">Holy Cross of Davao College</p>
+                <p class="cert-desc">
+                    Certificate of Participation awarded for active participation in the Capstone Project Writing 2 Workshop.
+                </p>
+                <p class="date">August 10, 2024</p>
+            </article>
+
+            <article class="cert-card" data-image="images/certs/capstone-writing-1.jpg">
+                <img src="images/certs/capstone-writing-1.jpg" alt="Capstone Project Writing 1 Workshop Certificate" class="cert-thumb">
+                <span class="cert-badge">05</span>
+                <h3>Capstone Project Writing 1 Workshop</h3>
+                <p class="issuer">Holy Cross of Davao College</p>
+                <p class="cert-desc">
+                    Certificate of Participation awarded for active participation in the Capstone Project Writing 1 Workshop.
+                </p>
+                <p class="date">June 19, 2024</p>
+            </article>
+
+            <article class="cert-card" data-image="images/certs/mcits-2023.jpg">
+                <img src="images/certs/mcits-2023.jpg" alt="MCITS 2023 Certificate" class="cert-thumb">
+                <span class="cert-badge">06</span>
+                <h3>MCITS 2023</h3>
+                <p class="issuer">PSITE Davao Region / CDITE Region XI</p>
+                <p class="cert-desc">
+                    Certificate of Participation for active participation in the Mindanao Conference for IT Students.
+                </p>
+                <p class="date">May 5, 2023</p>
+            </article>
+        </div>
+    </section>
+
+    <div class="cert-modal" id="certModal">
+        <span class="cert-modal-close" id="certModalClose">&times;</span>
+        <img class="cert-modal-content" id="certModalImage" src="" alt="Certificate Preview">
+        <div class="cert-modal-caption" id="certModalCaption"></div>
+    </div>
+
+    <section class="projects" id="projects">
+        <div class="section-title">
+            <p>Featured Work</p>
+            <h2>Project</h2>
+        </div>
+
+        <div class="single-project-wrap">
+            <article class="featured-project">
+                <div class="featured-project-image">
+                    <img src="images/projects/wearmoko-cover.jpg" alt="WearMoKo project preview">
+                </div>
+
+                <div class="featured-project-content">
+                    <span class="project-label">Featured Project</span>
+                    <h3>WearMoKo</h3>
+                    <p class="project-subtitle">A Real-Time Monitoring Application and Emergency Assistance Tool</p>
+
+                    <p class="project-description">
+                        WearMoKo is a mobile application concept focused on real-time monitoring and emergency assistance. It was developed as a research-driven project that aims to improve user safety through accessible, responsive, and user-centered interface design.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Figma</span>
+                        <span>UI/UX</span>
+                        <span>Mobile Design</span>
+                        <span>Research</span>
+                        <span>Emergency Tech</span>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail-item">
+                            <h4>Role</h4>
+                            <p>Researcher / IoT Developer</p>
+                        </div>
+
+                        <div class="project-detail-item">
+                            <h4>Category</h4>
+                            <p>Capstone Project</p>
+                        </div>
+
+                        <div class="project-detail-item">
+                            <h4>Platform</h4>
+                            <p>Mobile Application</p>
+                        </div>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="[figma.com](https://www.figma.com/design/bKurZrxf9mDifOJlfk6LJA/WearMoKo?node-id=0-1&p=f)" target="_blank" class="btn-primary">
+                            <i class="fas fa-up-right-from-square"></i> View Figma Design
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <p>Get In Touch</p>
+            <h2>Contact</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>xanderbardisco@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+63 993 959 7986</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Waling-waling St. Buhangin, Davao City, Philippines</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="johndoe@gmail.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Inquiry">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Hello, I would like to discuss..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Alexander Grant Rebusora. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const certCards = document.querySelectorAll('.cert-card');
+        const certModal = document.getElementById('certModal');
+        const certModalImage = document.getElementById('certModalImage');
+        const certModalCaption = document.getElementById('certModalCaption');
+        const certModalClose = document.getElementById('certModalClose');
+
+        certCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const imageSrc = card.getAttribute('data-image');
+                const title = card.querySelector('h3').textContent;
+                const issuer = card.querySelector('.issuer').textContent;
+                const date = card.querySelector('.date').textContent;
+
+                certModalImage.src = imageSrc;
+                certModalImage.alt = title;
+                certModalCaption.textContent = `${title} - ${issuer} - ${date}`;
+                certModal.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        certModalClose.addEventListener('click', () => {
+            certModal.classList.remove('show');
+            certModalImage.src = '';
+            document.body.style.overflow = 'auto';
+        });
+
+        certModal.addEventListener('click', (e) => {
+            if (e.target === certModal) {
+                certModal.classList.remove('show');
+                certModalImage.src = '';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                certModal.classList.remove('show');
+                certModalImage.src = '';
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body>
+
+</html>
